@@ -9,3 +9,7 @@
 # Type Theory
 
 - [[CS ∩ Mathematics|https://www.youtube.com/watch?v=ZDEHf1wR7VA&feature=youtu.be]], [[Propositions as Types|https://www.youtube.com/watch?v=SknxggwRPzU]]
+
+# Homotopy Theory
+
+- [[Elementary Homotopy|https://www.youtube.com/watch?v=0tZCILVmPng&list=PLCgncMh0TrClLOU991FDEQK5LF_Aqm4FS]]
