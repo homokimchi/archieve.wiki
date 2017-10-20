@@ -8,4 +8,4 @@
 
 # Type Theory
 
-- [[CS ∩ Mathematics|https://www.youtube.com/watch?v=ZDEHf1wR7VA&feature=youtu.be]]
+- [[CS ∩ Mathematics|https://www.youtube.com/watch?v=ZDEHf1wR7VA&feature=youtu.be]], [[Propositions as Types|https://www.youtube.com/watch?v=SknxggwRPzU]]
