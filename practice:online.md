@@ -1,7 +1,7 @@
 # Laptop
 
 - AdGuard without HTTPS filtering and DNSCrypt on a host
-- uBlock Origin and BeeLine Reader on a browser
+- uBlock Origin, Vimium, Wikiwand and BeeLine Reader on a browser
 - Night Shift On
 
 # Mobile
