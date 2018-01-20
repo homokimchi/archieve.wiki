@@ -10,6 +10,12 @@
     - evil
     - org
     - projectile
+  - Essential Concepts
+    - prefix
+    - files and buffers
+  - Essential Key Bindings
+    - 
+    - {prefix} C-h, C-h {option}
   - Tutorials
     - http://tuhdo.github.io/index.html
 
