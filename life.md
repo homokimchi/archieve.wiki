@@ -1,0 +1,3 @@
+# Life
+
+I would be happier if I had known how time drift by itself. My daughter, you'd better think time is like tomato. You have dozens of tomato in your arms when you get up in the morning. You're going to sell them to good buyers and usually coming back home with some unsold. The buyers are buying your tomato if what they bought turn out fresh and quality. You are probably getting richier in that case in terms of wealth and spirit. But it is often the case tomato is not took care of within hair of being in your arms.
