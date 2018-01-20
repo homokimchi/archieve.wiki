@@ -1,6 +1,18 @@
-# Writing an article
+# Editors 
 
 - StackEdit + Google Drive
+- Neovim
+- Emacs
+  - Essential Packages
+    - use-package
+    - helm
+    - company
+    - evil
+    - org
+    - projectile
+  - Tutorials
+    - http://tuhdo.github.io/index.html
+
 
 # Planning 
 
